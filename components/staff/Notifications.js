@@ -1,10 +1,6 @@
 function Notifications() {
   try {
-    const [notifications, setNotifications] = React.useState([
-      { id: 1, title: 'New Task Assigned', message: 'You have been assigned to "Living Room Design Review"', date: '2025-11-03', read: false },
-      { id: 2, title: 'Deadline Reminder', message: 'Your task is due in 2 days', date: '2025-11-02', read: false },
-      { id: 3, title: 'Schedule Update', message: 'Client meeting rescheduled to tomorrow 10 AM', date: '2025-11-01', read: true }
-    ]);
+    const [notifications, setNotifications] = React.useState([]);
 
     const unreadCount = notifications.filter(n => !n.read).length;
 

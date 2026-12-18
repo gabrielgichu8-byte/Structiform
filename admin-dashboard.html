@@ -18,7 +18,7 @@
         }
     </style>
     <script>
-        (function() {
+        document.addEventListener('DOMContentLoaded', function() {
             const savedTheme = localStorage.getItem('theme') || 'system';
             const savedColor = localStorage.getItem('primaryColor') || '#ff6b35';
             document.documentElement.style.setProperty('--primary-color', savedColor);
@@ -37,7 +37,7 @@
                     document.body.style.color = '#f7fafc';
                 }
             }
-        })();
+        });
     </script>
 </head>
 <body>

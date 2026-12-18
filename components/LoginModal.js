@@ -62,12 +62,6 @@ function LoginModal({ onClose }) {
               Login
             </button>
           </form>
-
-          <div className="mt-4 text-sm text-gray-500 text-center">
-            <p>Demo credentials:</p>
-            <p>Admin: admin@structiform.com / admin123</p>
-            <p>Staff: staff@structiform.com / staff123</p>
-          </div>
         </div>
       </div>
     );

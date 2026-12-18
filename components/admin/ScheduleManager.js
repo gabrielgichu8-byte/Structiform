@@ -1,10 +1,6 @@
 function ScheduleManager() {
   try {
-    const [events, setEvents] = React.useState([
-      { id: 1, title: 'Client Meeting - Living Room Project', date: '2025-11-05', time: '10:00 AM' },
-      { id: 2, title: 'Site Visit - Office Renovation', date: '2025-11-08', time: '2:00 PM' },
-      { id: 3, title: 'Design Presentation', date: '2025-11-12', time: '11:00 AM' }
-    ]);
+    const [events, setEvents] = React.useState([]);
     const [showModal, setShowModal] = React.useState(false);
     const [editEvent, setEditEvent] = React.useState(null);
 

@@ -1,10 +1,6 @@
 function MySchedule() {
   try {
-    const [schedule, setSchedule] = React.useState([
-      { id: 1, title: 'Client Meeting', date: '2025-11-05', time: '10:00 AM', location: 'Office' },
-      { id: 2, title: 'Site Visit', date: '2025-11-08', time: '2:00 PM', location: '123 Main St' },
-      { id: 3, title: 'Team Review', date: '2025-11-12', time: '11:00 AM', location: 'Conference Room' }
-    ]);
+    const [schedule, setSchedule] = React.useState([]);
 
     return (
       <div data-name="my-schedule" data-file="components/staff/MySchedule.js">

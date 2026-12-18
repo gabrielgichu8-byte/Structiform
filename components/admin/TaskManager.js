@@ -1,9 +1,6 @@
 function TaskManager() {
   try {
-    const [tasks, setTasks] = React.useState([
-      { id: 1, title: 'Living Room Design Review', assignee: 'John Doe', status: 'pending', dueDate: '2025-11-10', priority: 'High', category: 'Design' },
-      { id: 2, title: 'Office Space Planning', assignee: 'Jane Smith', status: 'in-progress', dueDate: '2025-11-15', priority: 'Medium', category: 'Planning' }
-    ]);
+    const [tasks, setTasks] = React.useState([]);
     
     const [showCreateModal, setShowCreateModal] = React.useState(false);
     const [editTask, setEditTask] = React.useState(null);

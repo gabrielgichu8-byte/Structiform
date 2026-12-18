@@ -1,9 +1,6 @@
 function MyTasks() {
   try {
-    const [myTasks, setMyTasks] = React.useState([
-      { id: 1, title: 'Living Room Design Review', status: 'pending', dueDate: '2025-11-10', priority: 'High' },
-      { id: 2, title: 'Client Presentation Prep', status: 'in-progress', dueDate: '2025-11-08', priority: 'Medium' }
-    ]);
+    const [myTasks, setMyTasks] = React.useState([]);
 
     return (
       <div data-name="my-tasks" data-file="components/staff/MyTasks.js">

@@ -4,23 +4,30 @@ function ProjectGallery() {
     
     const filters = ['All', 'Living Rooms', 'Offices', 'Renovations', 'Kitchens'];
     
-    const projects = [
-      { id: 1, title: 'Modern Living Space', category: 'Living Rooms', image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80' },
-      { id: 2, title: 'Corporate Office', category: 'Offices', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80' },
-      { id: 3, title: 'Kitchen Renovation', category: 'Renovations', image: 'https://images.unsplash.com/photo-1556912173-3bb406ef7e77?w=600&q=80' },
-      { id: 4, title: 'Luxury Living Room', category: 'Living Rooms', image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80' },
-      { id: 5, title: 'Modern Kitchen', category: 'Kitchens', image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&q=80' },
-      { id: 6, title: 'Home Office', category: 'Offices', image: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&q=80' }
-    ];
+    const [projects, setProjects] = React.useState([]);
+
+    React.useEffect(() => {
+      loadProjects();
+    }, []);
+
+    const loadProjects = async () => {
+      const result = await trickleListObjects('project', 6, true);
+      setProjects(result.items.map(p => ({
+        id: p.objectId,
+        title: p.objectData.title,
+        category: p.objectData.category,
+        image: p.objectData.image
+      })));
+    };
 
     const filteredProjects = activeFilter === 'All' 
       ? projects 
       : projects.filter(p => p.category === activeFilter);
 
     return (
-      <section className="py-16 bg-gray-50" data-name="gallery" data-file="components/ProjectGallery.js">
+      <section className="py-10 sm:py-12 md:py-16 bg-gray-50" data-name="gallery" data-file="components/ProjectGallery.js">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h3 className="text-3xl font-bold text-center mb-8">Featured Projects</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold text-center mb-6 sm:mb-8">Featured Projects</h3>
           
           <div className="flex flex-wrap justify-center gap-3 mb-12">
             {filters.map(filter => (

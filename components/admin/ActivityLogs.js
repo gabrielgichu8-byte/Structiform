@@ -1,11 +1,6 @@
 function ActivityLogs() {
   try {
-    const [logs, setLogs] = React.useState([
-      { id: 1, user: 'John Doe', action: 'Logged in', time: '2025-11-03 10:30 AM', type: 'auth' },
-      { id: 2, user: 'Admin', action: 'Created new task', time: '2025-11-03 09:15 AM', type: 'task' },
-      { id: 3, user: 'Jane Smith', action: 'Updated profile', time: '2025-11-03 08:45 AM', type: 'edit' },
-      { id: 4, user: 'System', action: 'Backup completed', time: '2025-11-03 02:00 AM', type: 'system' }
-    ]);
+    const [logs, setLogs] = React.useState([]);
 
     const [filter, setFilter] = React.useState('all');
     const [selectedType, setSelectedType] = React.useState(null);

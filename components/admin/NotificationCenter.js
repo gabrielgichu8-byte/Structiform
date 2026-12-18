@@ -1,9 +1,6 @@
 function NotificationCenter() {
   try {
-    const [notifications, setNotifications] = React.useState([
-      { id: 1, title: 'System Maintenance', message: 'Scheduled for Sunday 2 AM', type: 'info', viewed: false },
-      { id: 2, title: 'Security Alert', message: '3 failed login attempts detected', type: 'warning', viewed: false }
-    ]);
+    const [notifications, setNotifications] = React.useState([]);
     const [showCreateModal, setShowCreateModal] = React.useState(false);
     const [newAlert, setNewAlert] = React.useState({ title: '', message: '', type: 'info', freeze: false });
 

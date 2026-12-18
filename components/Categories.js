@@ -8,9 +8,9 @@ function Categories() {
     ];
 
     return (
-      <section className="py-16 bg-white" data-name="categories" data-file="components/Categories.js">
+      <section className="py-10 sm:py-12 md:py-16 bg-white" data-name="categories" data-file="components/Categories.js">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h3 className="text-3xl font-bold text-center mb-12">Our Specialties</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold text-center mb-8 sm:mb-12">Our Specialties</h3>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {categories.map((category, index) => (

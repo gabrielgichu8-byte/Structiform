@@ -1,10 +1,6 @@
 function BackupCenter() {
   try {
-    const [backups, setBackups] = React.useState([
-      { id: 1, name: 'Auto Backup - Daily', date: '2025-11-03', size: '24.5 MB', type: 'Automatic' },
-      { id: 2, name: 'Manual Backup', date: '2025-11-01', size: '23.8 MB', type: 'Manual' },
-      { id: 3, name: 'Auto Backup - Weekly', date: '2025-10-28', size: '22.1 MB', type: 'Automatic' }
-    ]);
+    const [backups, setBackups] = React.useState([]);
     const [showScheduleModal, setShowScheduleModal] = React.useState(false);
     const [schedule, setSchedule] = React.useState({ frequency: 'daily', time: '02:00', day: 'Monday' });
 

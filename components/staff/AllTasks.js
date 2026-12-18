@@ -1,10 +1,6 @@
 function AllTasks() {
   try {
-    const [tasks, setTasks] = React.useState([
-      { id: 1, title: 'Living Room Design Review', assignee: 'John Doe', status: 'pending', dueDate: '2025-11-10', category: 'Design' },
-      { id: 2, title: 'Office Space Planning', assignee: 'Jane Smith', status: 'in-progress', dueDate: '2025-11-15', category: 'Planning' },
-      { id: 3, title: 'Kitchen Renovation Consultation', assignee: 'Mike Johnson', status: 'completed', dueDate: '2025-11-05', category: 'Consultation' }
-    ]);
+    const [tasks, setTasks] = React.useState([]);
 
     return (
       <div data-name="all-tasks" data-file="components/staff/AllTasks.js">
